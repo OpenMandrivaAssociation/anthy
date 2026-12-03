@@ -6,10 +6,10 @@
 Name:		anthy
 Summary:	A Japanese words input system
 Version:	9100h
-Release:	25.%{dic_date}.5
+Release:	25.%{dic_date}.6
 Group:		System/Internationalization
 License:	GPLv2+
-Url:		https://www.geocities.jp/ep3797/anthy_dict_01.html
+Url:		https://wiki.debian.org/Teams/DebianAnthy
 Source0:	http://sourceforge.net/projects/mdk-ut/files/30-source/source/%{name}-%{version}-%{dic_date}ut.tar.bz2
 
 BuildRequires:	autoconf
